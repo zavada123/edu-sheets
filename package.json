@@ -35,15 +35,15 @@
     "./style.css": "./lib/style.css"
   },
   "dependencies": {
-    "@univerjs/core": "1.6.2",
-    "@univerjs/engine-formula": "1.6.2",
-    "@univerjs/preset-sheets-conditional-formatting": "1.6.2",
-    "@univerjs/preset-sheets-core": "1.6.2",
-    "@univerjs/preset-sheets-filter": "1.6.2",
-    "@univerjs/preset-sheets-sort": "1.6.2",
-    "@univerjs/presets": "1.6.2",
-    "@univerjs/sheets": "1.6.2",
-    "@univerjs/sheets-formula": "1.6.2",
+    "@univerjs/core": "1.6.3",
+    "@univerjs/engine-formula": "1.6.3",
+    "@univerjs/preset-sheets-conditional-formatting": "1.6.3",
+    "@univerjs/preset-sheets-core": "1.6.3",
+    "@univerjs/preset-sheets-filter": "1.6.3",
+    "@univerjs/preset-sheets-sort": "1.6.3",
+    "@univerjs/presets": "1.6.3",
+    "@univerjs/sheets": "1.6.3",
+    "@univerjs/sheets-formula": "1.6.3",
     "rxjs": "7.8.2"
   },
   "devDependencies": {
@@ -53,7 +53,7 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vitest": "^5.1.2"
   },
   "peerDependencies": {
